@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background: #f7f7f7;
+}
+table {
+    border-collapse: collapse;
+    background: #fff;
+}
+th {
+    background: #003366;
+    color: #fff;
+    padding: 8px;
+}
+td {
+    padding: 6px 10px;
+}
+input, select, button {
+    padding: 4px 6px;
+}
+a {
+    color: #003366;
+}
